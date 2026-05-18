@@ -33,3 +33,13 @@ void registrarOperacao(const char tipo[], float valor) {
     sprintf(operacao3, "%s", tipo);
     valor3 = valor;
 }
+
+void mostrarExtrato() {
+    printf("\n========= EXTRATO =========\n");
+    printf("1. %s - R$ %.2f\n", operacao1, valor1);
+    printf("2. %s - R$ %.2f\n", operacao2, valor2);
+    printf("3. %s - R$ %.2f\n", operacao3, valor3);
+    printf("---------------------------\n");
+    printf("Saldo atual: R$ %.2f\n", saldo);
+    printf("===========================\n");
+}
