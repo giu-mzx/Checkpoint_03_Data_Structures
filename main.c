@@ -17,3 +17,9 @@ void exibirMenu() {
     printf("========================\n");
     printf("Escolha uma opcao:  ");
 }
+
+void consultarSaldo(float saldoAtual) {
+    printf("\n========================\n");
+    printf("Saldo atual: R$ %.2f\n", saldoAtual);
+    printf("========================\n");
+}
