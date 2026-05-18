@@ -86,3 +86,36 @@ float realizarDeposito(float saldoAtual) {
  
     return saldoAtual;
 }
+
+int main() {
+    do {
+        system("cls");
+        exibirMenu();
+        scanf("%d", &opcao);
+        while(getchar() != '\n');
+        switch(opcao) {
+            case 1:
+                consultarSaldo(saldo);
+            break;
+            case 2:
+                saldo = realizarSaque(saldo);
+            break;
+            case 3:
+                saldo = realizarDeposito(saldo);
+            break;
+            case 4:
+                mostrarExtrato();
+            break;
+            case 0:
+                printf("Saindo...\n");
+            break;
+            default:
+                printf("Opcao invalida!\n");
+        }
+ 
+        printf("\nPressione ENTER para continuar");
+        while(getchar() != '\n');
+        getchar();
+    } while(opcao != 0);
+    return 0;
+}
