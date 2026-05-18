@@ -8,12 +8,12 @@ char operacao1[20] = "Nenhuma", operacao2[20] = "Nenhuma", operacao3[20] = "Nenh
 void exibirMenu() {
     printf("\n========================\n");
     printf("   CAIXA ELETRONICO\n");
-    printf("========================\n");
+    printf("=========================\n");
     printf("1 - Consultar Saldo\n");
     printf("2 - Realizar Saque\n");
     printf("3 - Realizar Deposito\n");
     printf("4 - Ver Extrato\n");
     printf("0 - Sair\n");
     printf("========================\n");
-    printf("Escolha uma opcao: ");
+    printf("Escolha uma opcao:  ");
 }
