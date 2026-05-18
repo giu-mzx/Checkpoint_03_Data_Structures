@@ -43,3 +43,31 @@ void mostrarExtrato() {
     printf("Saldo atual: R$ %.2f\n", saldo);
     printf("===========================\n");
 }
+
+float realizarSaque(float saldoAtual) {
+    float valorSaque;
+    if(tentativasInvalidas >= 3) {
+    printf("\nMuitas tentativas invalidas!\n");
+    printf("Operacao bloqueada!\n");
+    return saldoAtual;
+}
+    printf("\nRealizar saque de: ");
+    scanf("%f", &valorSaque);
+    if(valorSaque > saldoAtual) {
+        printf("Saldo insuficiente!\n");
+        tentativasInvalidas++;
+    } else if(valorSaque <= 0) {
+        printf("Valor invalido!\n");
+        tentativasInvalidas++;
+    } else if(totalSacadoDia + valorSaque > 1000) {  // Limita o valor do saque diário
+    printf("Limite diario excedido!\n");
+    tentativasInvalidas++;
+    } else {
+        saldoAtual -= valorSaque;
+        totalSacadoDia += valorSaque;
+        printf("Saque realizado!\n");
+        registrarOperacao("Saque", valorSaque);
+    }
+ 
+    return saldoAtual;
+}
