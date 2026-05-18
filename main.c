@@ -71,3 +71,18 @@ float realizarSaque(float saldoAtual) {
  
     return saldoAtual;
 }
+
+float realizarDeposito(float saldoAtual) {
+    float valorDeposito;
+    printf("\nRealizar deposito de: ");
+    scanf("%f", &valorDeposito);
+    if(valorDeposito <= 0) {
+        printf("Valor invalido!\n");
+    } else {
+        saldoAtual += valorDeposito;
+        printf("Deposito realizado!\n");
+        registrarOperacao("Deposito", valorDeposito);
+    }
+ 
+    return saldoAtual;
+}
